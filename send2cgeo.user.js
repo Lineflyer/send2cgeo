@@ -4,7 +4,7 @@
 // @description    Add button "Send to c:geo" to geocaching.com and opencaching.de
 // @author         c:geo team and contributors
 // @require        http://code.jquery.com/jquery-3.5.1.min.js
-// @include        /^https?://www\.geocaching\.com/play/(search|map|owner)/
+// @include        /^https?://www\.geocaching\.com/play/(search|map|owner|results)/
 // @include        /^https?://www\.geocaching\.com/play/owner/(published|unpublished|archived)/
 // @include        /^https?://www\.geocaching\.com/play/owner/(published|unpublished|archived)/events/
 // @include        /^https?://www\.geocaching\.com/seek/(cache_details\.|nearest\.|)/
